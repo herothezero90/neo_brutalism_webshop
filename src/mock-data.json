@@ -1,0 +1,242 @@
+[
+  {
+    "id": "1",
+    "name": "Neo-Tokyo Pilot #04",
+    "price": 89.00,
+    "description": "Limited Edition Vinyl Figure from the Neo-Tokyo series. Hand-painted details.",
+    "longDescription": "The Neo-Tokyo Pilot #04 is a crowning achievement in premium vinyl collectibles. Standing 8 inches tall, this figure captures the gritty, neon-drenched aesthetic of futuristic cyber-warfare. Every piece is meticulously hand-painted by artisan designers, ensuring no two figures are exactly alike. It features articulated joints for dynamic posing and comes housed in a collector's display box with magnetic closures.",
+    "features": ["Hand-painted details", "8-inch premium vinyl", "Articulated joints", "Collector's packaging"],
+    "category": "Figures",
+    "image": "/products/neo_tokyo_pilot.png"
+  },
+  {
+    "id": "2",
+    "name": "Void-65 Custom Keeb",
+    "price": 245.00,
+    "description": "Hot-swap PCB, lubed & filmed linear switches, aluminum case.",
+    "longDescription": "Engineered for enthusiasts who demand perfection, the Void-65 delivers an unmatched typing experience out of the box. Constructed from aerospace-grade CNC aluminum, it provides immense heft and a premium acoustic profile. The hot-swappable PCB allows you to change switches without soldering, while the pre-installed linear switches are hand-lubed and filmed for a buttery smooth keystroke with zero scratchiness.",
+    "features": ["Aerospace CNC aluminum case", "Hot-swap 65% PCB", "Hand-lubed linear switches", "Custom acoustics foam pack"],
+    "category": "Keyboards",
+    "image": "/products/void_65_keeb.png"
+  },
+  {
+    "id": "3",
+    "name": "Binary Ghost Oversized",
+    "price": 35.00,
+    "description": "Heavyweight 100% Cotton oversized tee with glitch print.",
+    "longDescription": "Make a statement with the Binary Ghost oversized tee. Knit from ultra-heavyweight 100% organic cotton, this shirt offers a structured, boxy drape that perfectly complements modern streetwear aesthetics. The front graphic features a proprietary neon-glitch printing technique that practically glows under UV light, guaranteed to never crack or fade even after dozens of washes.",
+    "features": ["Heavyweight 100% organic cotton", "Oversized, boxy streetwear fit", "UV-reactive neon glitch print", "Pre-shrunk fabric"],
+    "category": "Shirts",
+    "image": "/products/binary_ghost_shirt.png"
+  },
+  {
+    "id": "4",
+    "name": "Super Retro Box Mini",
+    "price": 120.00,
+    "description": "Pre-loaded with 500+ classics. HDMI output, wireless controllers included.",
+    "longDescription": "Relive the golden age of gaming with the Super Retro Box Mini. This compact powerhouse fits in the palm of your hand but packs over 500 fully licensed 8-bit and 16-bit classics. Featuring flawless hardware emulation to eliminate input lag, it outputs crystal-clear 1080p via HDMI. No more tangled cords—the bundle includes two ergonomic 2.4GHz wireless controllers for seamless couch co-op.",
+    "features": ["500+ built-in classic games", "Zero-lag hardware emulation", "1080p HDMI upscaling", "Includes two wireless controllers"],
+    "category": "Retro",
+    "image": "/products/super_retro_box.png"
+  },
+  {
+    "id": "5",
+    "name": "Holo Charizard Proxy",
+    "price": 15.50,
+    "description": "Museum-quality proxy card. Holographic foil, tournament-sleeve ready.",
+    "longDescription": "The ultimate centerpiece for any binder. This museum-quality proxy card faithfully recreates one of the most iconic trading cards in history with stunning accuracy. Printed on premium cardstock with an advanced holographic foil treatment, the artwork shimmers dynamically as it catches the light. Perfect for casual play, display cases, or filling that impossible gap in your collection.",
+    "features": ["Premium cardstock weight", "Advanced dynamic holo-foil", "Standard TCG dimensions", "Perfect for display/casual play"],
+    "category": "TCG",
+    "image": "/products/holo_charizard.png"
+  },
+  {
+    "id": "6",
+    "name": "Mecha Godzilla 12\" Deluxe",
+    "price": 149.99,
+    "description": "Die-cast metal and PVC figure with LED eye feature and articulated joints.",
+    "longDescription": "A towering tribute to kaiju cinema. Standing an impressive 12 inches tall, this deluxe Mecha figure combines weighty die-cast metal armor plates with flexible PVC undersuits for maximum durability and posability. It features over 30 points of articulation, including a segmented tail. The piece de resistance is the battery-operated LED feature that illuminates the eyes and chest reactor with a menacing crimson glow.",
+    "features": ["Die-cast metal armor panels", "Over 30 points of articulation", "LED illuminated eyes/chest", "12-inch towering scale"],
+    "category": "Figures",
+    "image": "/products/mecha_godzilla.png"
+  },
+  {
+    "id": "7",
+    "name": "D20 Dice Set - Neon",
+    "price": 18.00,
+    "description": "Complete 7-piece polyhedral dice set with UV-reactive pigments.",
+    "longDescription": "Roll for initiative in style. This complete 7-piece polyhedral set (D4, D6, D8, D10, D00, D12, D20) is cast from high-grade, impact-resistant resin. The vivid neon green hue isn't just painted on—it's a UV-reactive pigment baked directly into the material, giving the dice a radioactive glow under blacklight. The numbers are deeply engraved and inked in high-contrast silver for instant readability across the table.",
+    "features": ["Complete 7-piece polyhedral set", "UV-reactive glowing resin", "High-contrast silver inking", "Impact-resistant material"],
+    "category": "TCG",
+    "image": "/products/neon_d20_dice.png"
+  },
+  {
+    "id": "8",
+    "name": "Pixel Dungeon Hoodie",
+    "price": 62.00,
+    "description": "Fleece-lined hoodie with all-over pixel dungeon map print. Unisex fit.",
+    "longDescription": "Wear your adventure. This ultra-cozy pullover hoodie is constructed from a premium cotton-poly blend with a brushed fleece interior for ultimate warmth during late-night gaming sessions. The exterior features a highly detailed, all-over sublimated print of a classic RPG pixel dungeon map. With a relaxed unisex fit, double-lined hood, and reinforced kangaroo pocket, it's as practical as it is nostalgic.",
+    "features": ["Premium cotton-poly blend", "Ultra-soft brushed fleece interior", "All-over sublimated pixel art", "Double-lined hood"],
+    "category": "Shirts",
+    "image": "/products/pixel_dungeon_hoodie.png"
+  },
+  {
+    "id": "9",
+    "name": "Sakura-75 Keyboard Kit",
+    "price": 189.00,
+    "description": "Gasket-mount 75% layout. Polycarbonate plate, dampening foam included.",
+    "longDescription": "The Sakura-75 barebones kit offers a soft, elegant take on mechanical keyboards. The frosted pink polycarbonate case diffuses underglow RGB beautifully, creating a floating bed of light on your desk. Its gasket-mounted design isolates the plate from the case, resulting in a flexible, cushioned typing feel and a deep, thocky sound signature. Includes case foam, plate foam, and PE switch pads.",
+    "features": ["Frosted polycarbonate case", "Gasket-mounted plate design", "75% compact layout", "Comprehensive foam dampening kit"],
+    "category": "Keyboards",
+    "image": "/products/sakura_75_keeb.png"
+  },
+  {
+    "id": "10",
+    "name": "Geralt Wolf Medallion",
+    "price": 30.00,
+    "description": "Silver-plated replica of the Witcher wolf medallion on leather cord.",
+    "longDescription": "Claim your destiny. This meticulously crafted pendant is a true 1:1 replica of the iconic wolf medallion. Cast in a dense zinc alloy and thickly plated in antiqued silver, it possesses a satisfying weight and a rugged, weathered finish that looks as though it's survived countless monster hunts. It hangs on a durable, genuine leather cord with an adjustable clasp.",
+    "features": ["Antiqued silver-plated finish", "Dense, weighty zinc alloy", "Genuine leather adjustable cord", "Highly detailed 3D sculpt"],
+    "category": "Figures",
+    "image": "/products/geralt_medallion.png"
+  },
+  {
+    "id": "11",
+    "name": "8-Bit Arcade Deskmat",
+    "price": 28.50,
+    "description": "900×400mm stitched-edge deskmat with retro arcade art. 4mm thick.",
+    "longDescription": "Transform your entire workspace into a retro high-score screen. Measuring a massive 900x400mm, this deskmat provides ample glide space for both your mouse and keyboard. The micro-woven cloth surface ensures pixel-perfect tracking for any mouse sensor. At 4mm thick, it provides plush wrist support and dampens keyboard ping, while the anti-fray stitched edges guarantee years of intense use without peeling.",
+    "features": ["Massive 900x400mm dimensions", "Plush 4mm thickness", "Anti-fray stitched edges", "High-glide micro-woven surface"],
+    "category": "Keyboards",
+    "image": "/products/arcade_deskmat.png"
+  },
+  {
+    "id": "12",
+    "name": "Cyber Samurai Fig",
+    "price": 72.00,
+    "description": "1/12 scale articulated figure. Interchangeable katana and blaster accessories.",
+    "longDescription": "Where feudal tradition meets corporate dystopia. This 1/12 scale Cyber Samurai is a marvel of action figure engineering. The sculpt blends classic samurai armor plating with exposed cybernetic muscle and neon cabling. It features incredibly tight double-jointed knees and elbows for extreme posing. The set includes multiple interchangeable hands, a translucent plasma katana, and an over-the-shoulder railgun.",
+    "features": ["1/12 scale (approx. 6 inches)", "Double-jointed extreme articulation", "Translucent plasma katana accessory", "Multiple interchangeable hands"],
+    "category": "Figures",
+    "image": "/products/cyber_samurai_fig.png"
+  },
+  {
+    "id": "13",
+    "name": "Game Over Bucket Hat",
+    "price": 22.00,
+    "description": "Embroidered 'GAME OVER' text. Reversible with solid black interior.",
+    "longDescription": "Shield yourself from the sun (and the real world) with this nostalgic piece of headwear. Made from durable 100% cotton twill, this bucket hat features thick, high-quality 3D embroidery of the classic 'GAME OVER' arcade text in vivid 8-bit green. The best part? It's fully reversible. Flip it inside out for a stealthy, solid black look when you need to fly under the radar.",
+    "features": ["100% durable cotton twill", "High-quality 3D embroidery", "Fully reversible design", "One size fits most"],
+    "category": "Shirts",
+    "image": "/products/bucket_hat.png"
+  },
+  {
+    "id": "14",
+    "name": "NES Controller Cushion",
+    "price": 34.00,
+    "description": "Officially licensed oversized NES controller plush pillow.",
+    "longDescription": "The perfect accent piece for your couch, gaming chair, or bed. This officially licensed cushion is meticulously shaped to match the exact proportions of the legendary 8-bit rectangle controller, scaled up to huggable dimensions. The D-pad and buttons are actually embroidered appliqués that add a delightful 3D texture, while the ultra-soft velvet-like exterior and dense polyfill make it incredibly comfortable.",
+    "features": ["Officially licensed merch", "Embroidered 3D button details", "Ultra-soft velvet-like exterior", "Dense, supportive polyfill"],
+    "category": "Retro",
+    "image": "/products/nes_cushion.png"
+  },
+  {
+    "id": "15",
+    "name": "Booster Pack x36 Box",
+    "price": 95.00,
+    "description": "Sealed display box. 36 booster packs of the latest expansion set.",
+    "longDescription": "The thrill of the pull, maximized. This factory-sealed retail display box contains 36 pristine booster packs of the highly sought-after Neon Rift expansion set. By grabbing a sealed box, you guarantee the mathematical odds of pulling multiple Ultra Rares and Secret Rares. Whether you're drafting with friends or chasing that one elusive chase card, this box is your best ticket to high-rarity loot.",
+    "features": ["Factory sealed display box", "Contains 36 booster packs", "Guaranteed rarity pull rates", "Latest expansion set"],
+    "category": "TCG",
+    "image": "/products/booster_box.png"
+  },
+  {
+    "id": "16",
+    "name": "RGB Coiled Cable",
+    "price": 42.00,
+    "description": "USB-C to USB-A aviator coiled cable. Custom sleeved, 6ft straight + 6in coil.",
+    "longDescription": "The finishing touch for any custom keyboard build. This artisan cable features secondary paracord sleeving underneath a durable Techflex outer layer, creating a vivid, two-tone purple braided aesthetic. The 6-inch coil is heat-treated multiple times to ensure perfect springiness and shape retention. It's connected by a heavy-duty 5-pin aviator connector, allowing you to swap ends in seconds.",
+    "features": ["Paracord & Techflex double-sleeving", "Heat-treated shape-retaining coil", "Heavy-duty metal aviator connector", "USB-C to USB-A interface"],
+    "category": "Keyboards",
+    "image": "/products/coiled_cable.png"
+  },
+  {
+    "id": "17",
+    "name": "CyberDeck-60 Ortho",
+    "price": 165.00,
+    "description": "Compact 60% ortholinear layout. Transparent acrylic case with neon accents.",
+    "longDescription": "Break away from the staggered row tradition with this cutting-edge 60% ortholinear mechanical keyboard. Designed for ergonomic typing and raw cyberpunk aesthetics, the grid-style layout reduces finger travel distance by aligning keys in perfectly straight columns. The case is constructed from stacked transparent acrylic panels that bend and diffract the underflow RGB lighting into a mesmerizing neon array. Paired with high-profile SA keycaps, it's a typing experience from the year 2099.",
+    "features": ["Ergonomic ortholinear grid layout", "Stacked transparent acrylic case", "Per-key and underglow RGB", "QMK/VIA fully programmable"],
+    "category": "Keyboards",
+    "image": "https://placehold.co/400x400/8a33d9/ffffff?text=CyberDeck+60"
+  },
+  {
+    "id": "18",
+    "name": "Shadow Holo Proxy",
+    "price": 14.00,
+    "description": "Dark psychic alien clone card. Holographic foil, tournament-sleeve ready.",
+    "longDescription": "A terrifyingly beautiful addition to any collection. This high-quality proxy card showcases the ultimate psychic clone monster emerging from the shadows. The advanced foil treatment applies a dark, iridescent sheen to the background while making the psychic energy effects pop with an eerie luminescence. Designed strictly as an art piece or for casual formats, it features the exact dimensions and cardstock weight of official releases.",
+    "features": ["Dark iridescent holo-foil", "Premium cardstock weight", "Standard TCG dimensions", "Striking shadow artwork"],
+    "category": "TCG",
+    "image": "https://placehold.co/400x400/360061/fed01b?text=Shadow+Holo"
+  },
+  {
+    "id": "19",
+    "name": "Mecha-Unit Tee",
+    "price": 38.00,
+    "description": "Black t-shirt featuring a green and purple mecha graphic. 100% cotton.",
+    "longDescription": "Show your allegiance to the defense effort with the Mecha-Unit graphic tee. Featuring an incredibly detailed, vector-art illustration of a legendary bio-mechanical robot in striking neon green and deep purple. Printed on a midweight 100% combed ringspun cotton blank, this shirt offers unparalleled softness and a modern, slightly tailored fit. The graphic is applied using eco-friendly water-based inks that melt into the fabric for a no-feel finish.",
+    "features": ["100% combed ringspun cotton", "Water-based eco-friendly ink", "No-feel graphic finish", "Modern tailored fit"],
+    "category": "Shirts",
+    "image": "https://placehold.co/400x400/6bff8f/004a1d?text=Mecha+Tee"
+  },
+  {
+    "id": "20",
+    "name": "ColorBoy Teal",
+    "price": 145.00,
+    "description": "Refurbished retro handheld console. Teal green shell, IPS backlit screen mod.",
+    "longDescription": "The ultimate way to play physical retro cartridges in the modern era. We took an original late-90s handheld motherboard, thoroughly cleaned and recapped it to ensure decades of future reliability. Then, we installed a gorgeous modern IPS backlit LCD screen, replacing the dim original display with vibrant colors, flawless viewing angles, and integer scaling. Housed in a brand-new, ultra-durable teal green reproduction shell.",
+    "features": ["Original recapped motherboard", "Modern IPS backlit LCD mod", "Vibrant reproduction shell", "Plays original physical cartridges"],
+    "category": "Retro",
+    "image": "https://placehold.co/400x400/0abeb0/ffffff?text=Teal+Retro"
+  },
+  {
+    "id": "21",
+    "name": "Resin Dragon Artisan",
+    "price": 45.00,
+    "description": "Hand-sculpted dragon head encapsulated in transparent purple resin. Cherry MX stem.",
+    "longDescription": "Crown your escape key with the king of beasts. This master-crafted artisan keycap begins with a micro-sculpted, hand-painted dragon head, which is then carefully cast inside a block of optically clear, UV-resistant purple resin. The SA-profile shape acts as a lens, magnifying the intricate details of the dragon's scales. Compatible with all Cherry MX style switches, it's a show-stopping centerpiece for any enthusiast board.",
+    "features": ["Hand-painted internal sculpt", "Optically clear UV resin", "SA-profile height", "Cherry MX stem compatible"],
+    "category": "Keyboards",
+    "image": "https://placehold.co/400x400/c284ff/360061?text=Dragon+Cap"
+  },
+  {
+    "id": "22",
+    "name": "RX-78-2 Model Kit",
+    "price": 55.00,
+    "description": "1/144 scale premium action figure model kit. Snap-fit assembly, no glue required.",
+    "longDescription": "Build the legend. This 1/144 scale 'Real Grade' equivalent model kit captures the grandfather of all real-robot mechas with unprecedented detail. Featuring an intricate inner skeletal frame with working hydraulic pistons, armor panels that slide and separate during movement, and color-injected plastic that requires zero painting to look stunning. Includes the iconic beam rifle, twin beam sabers, and expanding shield accessories.",
+    "features": ["Intricate inner skeletal frame", "Snap-fit, no glue assembly", "Pre-colored plastic runners", "Extensive weapon accessories"],
+    "category": "Figures",
+    "image": "https://placehold.co/400x400/ffffff/525252?text=RX-78+Kit"
+  },
+  {
+    "id": "23",
+    "name": "Mystic Lotus Proxy",
+    "price": 18.00,
+    "description": "Vintage border proxy card of the most powerful floral artifact. Heavy cardstock.",
+    "longDescription": "Channel infinite power with this stunning tribute to the holy grail of trading cards. Reimagined with breathtaking new fantasy art, this proxy features a glowing, ethereal black lotus flower surrounded by arcane energy. The card is framed with a classic, distressed vintage border that evokes the dawn of TCGs in the early 90s. An essential high-power piece for your most degenerate cube drafts or vintage proxy gauntlets.",
+    "features": ["Breathtaking reimagined artwork", "Distressed vintage border styling", "Cube-draft and proxy ready", "Heavyweight core paper"],
+    "category": "TCG",
+    "image": "https://placehold.co/400x400/383835/eae8e2?text=Lotus+Proxy"
+  },
+  {
+    "id": "24",
+    "name": "Pro Fight Stick",
+    "price": 199.00,
+    "description": "Tournament-grade arcade stick. Sanwa Denshi parts, heavy steel base.",
+    "longDescription": "Execute perfect one-frame links with absolute confidence. This tournament-tier arcade stick is built like a tank, featuring a thick, powder-coated steel base plate that refuses to shift on your lap during intense matches. It comes fully equipped with authentic Sanwa Denshi OBSF-30 buttons and a JLF joystick—the exact same hardware used in Japanese arcade cabinets. The plexiglass top panel is easily removable for custom artwork modding.",
+    "features": ["Authentic Sanwa Denshi parts", "Heavyweight steel chassis", "Removable plexiglass for custom art", "Universal console compatibility"],
+    "category": "Retro",
+    "image": "https://placehold.co/400x400/f74b6d/ffffff?text=Fight+Stick"
+  }
+]
